@@ -35,12 +35,6 @@
 - **Educational Institutions** requiring centralized notice distribution
 - **Academic Departments** managing multiple notice categories
 - **Students & Faculty** seeking instant access to important updates
-
-### 🌍 SEO & Geographic Optimization:
-- **Optimized for**: Nepal, Kathmandu, India, Bangladesh, South Asia
-- **Keywords**: University Notice Nepal, College Admission Nepal, Entrance Exam Nepal, Result Publication, Scholarship Information, Academic Announcements
-- **Target Audience**: Students, Faculty, Academic Administrators, Educational Institutions
-
 ---
 
 ## ✨ Key Features
