@@ -1,0 +1,38 @@
+.casual {
+    .container {
+        .row {
+            .casual-left {
+                .bca-syllabus {
+                    .area {
+                        table {
+                            margin-top: 10px;
+                            border-collapse: collapse;
+                            width: 100%;
+
+                            th {
+                                background-color: #212134;
+                                color: #fff;
+                                border: none !important;
+                            }
+
+                            tr {
+                                td {
+                                    a {
+                                        color: $LinkColor;
+                                    }
+                                }
+                            }
+
+                            td,
+                            th {
+                                border: 1px solid #dddddd;
+                                text-align: center;
+                                padding: 8px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

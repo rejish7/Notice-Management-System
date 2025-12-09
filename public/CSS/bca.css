@@ -1,0 +1,16 @@
+.casual .container .row .casual-left .bca-syllabus .area table {
+  margin-top: 10px;
+  border-collapse: collapse;
+  width: 100%;
+}
+.casual .container .row .casual-left .bca-syllabus .area table th {
+  background-color: #212134;
+  color: #fff;
+  border: none !important;
+}
+.casual .container .row .casual-left .bca-syllabus .area table td,
+.casual .container .row .casual-left .bca-syllabus .area table th {
+  border: 1px solid #dddddd;
+  text-align: center;
+  padding: 8px;
+}/*# sourceMappingURL=bca.css.map */
